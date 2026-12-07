@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Centaur & Agent Request Protocol
+    url: https://github.com/Atlas3DSS/replications/blob/main/REQUEST_PROTOCOL.md
+    about: Machine-readable JSON schema (request_schema.json), mandatory pre-screen gate, and deterministic gh issue create workflow.

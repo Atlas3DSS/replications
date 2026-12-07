@@ -1,0 +1,111 @@
+name: Replication Request
+description: Request an independent empirical replication or falsification (requires pinned public artifacts, requester baseline run, and explicit falsification criterion).
+title: "[Replication Request] "
+labels:
+  - replication-request
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Mandatory Pre-Screen Gate (Proof of Reproducibility)
+        Before any compute is allocated, requesters (human, centaur, or autonomous agent) must provide pinned public artifacts, exact commands plus raw numbers from a baseline/null check already executed, and an explicit falsification criterion. Incomplete, unrun, unpinned, or unsubstantiated requests are closed as `needs-repro-proof` without spending compute. Accepted runs are published permanently regardless of verdict (`REPLICATED`, `PARTIAL`, `FALSIFIED`, or `NULL`). See `REQUEST_PROTOCOL.md` and `request_schema.json` for CLI and agent submission.
+
+  - type: dropdown
+    id: requester_mode
+    attributes:
+      label: Requester Mode
+      description: Identify how this request was prepared.
+      options:
+        - Human
+        - Centaur (Human + AI)
+        - Autonomous Agent
+    validations:
+      required: true
+
+  - type: input
+    id: pinned_target
+    attributes:
+      label: Public Repository / Paper URL and Pinned Commit SHA or DOI
+      description: Immutable public reference only (full 40-char git commit SHA, pinned Hugging Face revision SHA, or DOI). Unpinned branch names (such as `main`) and paywalled black boxes are rejected.
+      placeholder: "https://github.com/org/repo @ 0123456789abcdef0123456789abcdef01234567 (or DOI 10.xxxx/xxxxx)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: open_artifacts
+    attributes:
+      label: Open-Weight Model(s), Public Dataset(s), and License(s)
+      description: List every checkpoint ID + revision SHA, public dataset URL, and license required to run offline. Write `none_cpu_only` if no model weights are needed.
+      placeholder: |
+        - Model: Qwen/Qwen3.5-4B (revision <40-char SHA>, Apache-2.0)
+        - Dataset: https://github.com/org/repo/blob/<sha>/data.jsonl (MIT)
+    validations:
+      required: true
+
+  - type: textarea
+    id: primary_claim
+    attributes:
+      label: Primary Claim and Quantitative Metric
+      description: State the exact empirical claim, target metric, sample count, and scope boundary.
+      placeholder: "Claim: Method X increases exact metric Y from A to B across N=100 held-out prompts on Model Z."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proof_of_reproducibility
+    attributes:
+      label: Proof of Reproducibility Already Executed (Exact Commands + Raw Measured Numbers + >=1 Baseline/Null Check)
+      description: Paste the exact commands you already ran, the raw measured numbers observed, and at least one baseline or null check you already executed. Requests without an executed requester run are closed as `needs-repro-proof`.
+      placeholder: |
+        Commands run:
+        ```sh
+        python3 eval.py --seed 42 --model ...
+        ```
+        Raw numbers observed (N=...):
+        - Treatment: ...
+        - Baseline / null check: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: falsification_criterion
+    attributes:
+      label: Explicit Falsification Criterion
+      description: State the concrete quantitative outcome that would refute the primary claim.
+      placeholder: "Claim is falsified if the treatment delta vs matched null drops below 0.05 or q_BH >= 0.05 on the held-out split."
+    validations:
+      required: true
+
+  - type: input
+    id: compute_estimate
+    attributes:
+      label: Hardware and Runtime Estimate
+      description: Approximate hardware and wall time needed for one clean replication pass.
+      placeholder: "Pure CPU (~5 min) or 1x 24GB GPU (~30 min)"
+    validations:
+      required: false
+
+  - type: textarea
+    id: machine_json
+    attributes:
+      label: Optional Machine-Readable JSON Payload (`request_schema.json`)
+      description: Required for Centaur and Autonomous Agent submissions; optional for manual Human submissions. Paste a validated JSON block conforming to `request_schema.json`.
+      render: json
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: prescreen_acknowledgments
+    attributes:
+      label: Mandatory Pre-Screen & Anti-File-Drawer Acknowledgments
+      description: All four boxes are required before triage.
+      options:
+        - label: Every code repository, dataset, and model checkpoint referenced above is public and pinned by immutable commit SHA or DOI (no unpinned claims or paywalled black boxes).
+          required: true
+        - label: I have already executed the exact commands above and provided raw measured numbers plus at least one baseline or null check; I understand incomplete, unrun, or unsubstantiated requests are closed as `needs-repro-proof` before any compute is spent.
+          required: true
+        - label: I have provided an explicit, quantitative falsification criterion capable of refuting the claim.
+          required: true
+        - label: Anti-file-drawer policy — I understand accepted runs are published permanently in this repository regardless of verdict (`REPLICATED`, `PARTIAL`, `FALSIFIED`, or `NULL`), with `certifies_zero_unknowns = false`.
+          required: true

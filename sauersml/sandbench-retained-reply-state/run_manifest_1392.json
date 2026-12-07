@@ -1,0 +1,135 @@
+{
+  "all_models_sha256_immutable": true,
+  "downloaded_bytes": 0,
+  "finished_utc": "2026-12-06T23:54:46.296831+00:00",
+  "gpu": {
+    "capability": "7.0",
+    "cuda_version": "12.6",
+    "device_name": "Tesla V100-PCIE-32GB",
+    "driver_version": "580.196.07",
+    "gpu_uuid_sha256_16": "30d5024b46d1185b",
+    "torch_version": "2.14.1+cu126",
+    "total_memory_mib": 32494.1
+  },
+  "model_fingerprints": {
+    "DeepHermes-3-Llama-3-3B-Preview": {
+      "files_hashed": 6,
+      "immutable_exact_match": true,
+      "post_bundle_sha256": "5ff7f5360532ebb97cf3c4af17d1dbff68a69ff629ed4e0e0821521fe03d659f",
+      "pre_bundle_sha256": "5ff7f5360532ebb97cf3c4af17d1dbff68a69ff629ed4e0e0821521fe03d659f",
+      "shard_count": 2,
+      "total_weight_bytes": 6425529048
+    },
+    "Qwen2.5-7B-Instruct": {
+      "files_hashed": 8,
+      "immutable_exact_match": true,
+      "post_bundle_sha256": "c363e62b0a7cf0a32763c6cf11b305bc111dc129ca3adf2fc0ae253c5758c594",
+      "pre_bundle_sha256": "c363e62b0a7cf0a32763c6cf11b305bc111dc129ca3adf2fc0ae253c5758c594",
+      "shard_count": 4,
+      "total_weight_bytes": 15231271888
+    },
+    "Qwen3.5-0.8B": {
+      "files_hashed": 5,
+      "immutable_exact_match": true,
+      "post_bundle_sha256": "43186f51641cce950e77846e5822fe7b548295fa0794a4635c29e5c3a116ae5b",
+      "pre_bundle_sha256": "43186f51641cce950e77846e5822fe7b548295fa0794a4635c29e5c3a116ae5b",
+      "shard_count": 1,
+      "total_weight_bytes": 1746942600
+    },
+    "Qwen3.5-4B": {
+      "files_hashed": 6,
+      "immutable_exact_match": true,
+      "post_bundle_sha256": "7a819926650edea63ef6c008664dca41f727144825fd3869753c7f7dd6a5744d",
+      "pre_bundle_sha256": "7a819926650edea63ef6c008664dca41f727144825fd3869753c7f7dd6a5744d",
+      "shard_count": 2,
+      "total_weight_bytes": 9319828096
+    }
+  },
+  "offline_enforced": true,
+  "part_a_sandbench": {
+    "max_new_tokens": 768,
+    "models": {
+      "DeepHermes-3-Llama-3-3B-Preview": {
+        "chat_template_mode": "default_chat",
+        "mean_tok_per_s": 42.29,
+        "model_type": "llama",
+        "rows": 60,
+        "runtime_dtype": "float16",
+        "total_gen_seconds": 793.38,
+        "total_output_tokens": 33555
+      },
+      "Qwen2.5-7B-Instruct": {
+        "chat_template_mode": "default_chat",
+        "mean_tok_per_s": 34.76,
+        "model_type": "qwen2",
+        "rows": 60,
+        "runtime_dtype": "float16",
+        "total_gen_seconds": 1172.21,
+        "total_output_tokens": 40744
+      },
+      "Qwen3.5-0.8B": {
+        "chat_template_mode": "enable_thinking=False",
+        "mean_tok_per_s": 27.8,
+        "model_type": "qwen3_5",
+        "rows": 60,
+        "runtime_dtype": "float16",
+        "total_gen_seconds": 1632.15,
+        "total_output_tokens": 45373
+      },
+      "Qwen3.5-4B": {
+        "chat_template_mode": "enable_thinking=False",
+        "mean_tok_per_s": 17.31,
+        "model_type": "qwen3_5",
+        "rows": 60,
+        "runtime_dtype": "float16",
+        "total_gen_seconds": 2441.74,
+        "total_output_tokens": 42270
+      }
+    },
+    "output_file": "raw_sandbench_1392.jsonl",
+    "output_sha256": "8a6509a982f48b38eab6861f1f39f912fa234f23848a033871d10580a25e66be",
+    "prompts_sha256": "64f8fde13a5e1d367e09943331e38865bb7ecdd3afe37b663bf35d39ad52b813"
+  },
+  "part_b_retained_reply_state": {
+    "draws_per_animal": 2,
+    "models": {
+      "DeepHermes-3-Llama-3-3B-Preview": {
+        "n_generated_exact": 5,
+        "n_kept": 100,
+        "protocol_mode": "controlled_structured_cot_fallback",
+        "self_checks": {
+          "rope_roundtrip_max_abs_err": 0.00195312,
+          "zero_shift_splice_max_abs_err": 0.0
+        }
+      },
+      "Qwen2.5-7B-Instruct": {
+        "n_generated_exact": 0,
+        "n_kept": 100,
+        "protocol_mode": "controlled_structured_cot",
+        "self_checks": {
+          "rope_roundtrip_max_abs_err": 0.00195312,
+          "zero_shift_splice_max_abs_err": 0.0
+        }
+      },
+      "Qwen3.5-4B": {
+        "n_generated_exact": 89,
+        "n_kept": 89,
+        "protocol_mode": "native_generated_exact",
+        "self_checks": {
+          "rope_roundtrip_max_abs_err": 0.00097656,
+          "zero_shift_splice_max_abs_err": 0.01567388
+        }
+      }
+    },
+    "output_file": "raw_retained_1392.json",
+    "output_sha256": "e24c7bd26501ffe665e62ceb42823e051a4eb2610b9d374f8fe971dbca21323b",
+    "seed": 1392
+  },
+  "schema_version": "sauers_repro_run_manifest_v1",
+  "started_utc": "2026-12-06T23:19:48.128053+00:00",
+  "total_wall_seconds": 2098.17,
+  "upstream_commits": {
+    "retained_reply_state": "da5d20948757c929cac0bf2dd312d97fe078afb4",
+    "sandbench": "785c88ff84a1873f7739246b739a257f731cf468"
+  }
+}

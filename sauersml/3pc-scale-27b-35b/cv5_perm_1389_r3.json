@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "study_id": "sauers_3pc_scale_27b_35b_1389_r3",
+  "source_results_file": "sauers_3pc_scale_1389.json",
+  "source_results_sha256": "f771d7b4f3a7850bd0ba0e9fefa4139fd33c1c020ba62acd48bdd832bc589671",
+  "folds_definition": "interleaved_mod_5",
+  "pca_scope_note": "PCA basis fit globally across all 180 bare-role personas before 179-persona OLS tag regression (plain assistant excluded from OLS regression folds only; plotted Procrustes orientation uses all 180 personas).",
+  "permutation_method": "fixed_seed_monte_carlo_add_one",
+  "n_perm": 2000,
+  "seed": 20261206,
+  "models": {
+    "qwen3_vl_8b_pure_softmax": {
+      "L0_mean_prompt": {
+        "obs_cv5_r2": 0.081925,
+        "obs_full_fit_r2": 0.121938,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_last_token": {
+        "obs_cv5_r2": 0.503078,
+        "obs_full_fit_r2": 0.556045,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_mean_prompt": {
+        "obs_cv5_r2": 0.285507,
+        "obs_full_fit_r2": 0.305375,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_mean_prompt_no_bos": {
+        "obs_cv5_r2": 0.408011,
+        "obs_full_fit_r2": 0.415424,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_last_token": {
+        "obs_cv5_r2": 0.704888,
+        "obs_full_fit_r2": 0.712329,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_mean_prompt": {
+        "obs_cv5_r2": 0.544137,
+        "obs_full_fit_r2": 0.551512,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_mean_prompt_no_bos": {
+        "obs_cv5_r2": 0.545074,
+        "obs_full_fit_r2": 0.550752,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      }
+    },
+    "arete_27b_dense_hybrid": {
+      "L0_mean_prompt": {
+        "obs_cv5_r2": 0.0009,
+        "obs_full_fit_r2": 0.045603,
+        "ge_count": 9,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.004998,
+        "stored_full_fit_qr_perm_p": 0.001
+      },
+      "L50_last_token": {
+        "obs_cv5_r2": 0.292601,
+        "obs_full_fit_r2": 0.320865,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_mean_prompt": {
+        "obs_cv5_r2": 0.547782,
+        "obs_full_fit_r2": 0.55643,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_mean_prompt_no_bos": {
+        "obs_cv5_r2": 0.547072,
+        "obs_full_fit_r2": 0.555642,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_last_token": {
+        "obs_cv5_r2": 0.292887,
+        "obs_full_fit_r2": 0.30736,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_mean_prompt": {
+        "obs_cv5_r2": 0.708029,
+        "obs_full_fit_r2": 0.718251,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_mean_prompt_no_bos": {
+        "obs_cv5_r2": 0.711401,
+        "obs_full_fit_r2": 0.721569,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      }
+    },
+    "qwen35_35b_a3b_moe_hybrid": {
+      "L0_mean_prompt": {
+        "obs_cv5_r2": 0.186648,
+        "obs_full_fit_r2": 0.226807,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_last_token": {
+        "obs_cv5_r2": 0.525832,
+        "obs_full_fit_r2": 0.545124,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_mean_prompt": {
+        "obs_cv5_r2": 0.704136,
+        "obs_full_fit_r2": 0.712121,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L50_mean_prompt_no_bos": {
+        "obs_cv5_r2": 0.705347,
+        "obs_full_fit_r2": 0.713394,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_last_token": {
+        "obs_cv5_r2": 0.705384,
+        "obs_full_fit_r2": 0.714957,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_mean_prompt": {
+        "obs_cv5_r2": 0.798824,
+        "obs_full_fit_r2": 0.804798,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      },
+      "L75_mean_prompt_no_bos": {
+        "obs_cv5_r2": 0.798847,
+        "obs_full_fit_r2": 0.804808,
+        "ge_count": 0,
+        "n_perm": 2000,
+        "seed": 20261206,
+        "cv5_perm_p": 0.0005,
+        "stored_full_fit_qr_perm_p": 0.0005
+      }
+    }
+  }
+}

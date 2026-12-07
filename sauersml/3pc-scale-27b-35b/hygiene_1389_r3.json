@@ -1,0 +1,36 @@
+{
+  "markdown_prose": {
+    "REPORT_1389_R3.md": {
+      "status": "DESLOP_PASS",
+      "passed": true,
+      "n_issues": 0
+    }
+  },
+  "workspace_hygiene": {
+    "status": "HYGIENE_OK",
+    "passed": true,
+    "n_leaks": 0,
+    "n_clutter": 0,
+    "pragma_scan": {
+      "schema": "centaur-audit-hygiene-v3",
+      "check": "TOKENIZE_PRAGMA_SCAN",
+      "files_scanned": 5,
+      "n_findings": 0,
+      "passed": true,
+      "status": "ZERO_PRAGMA_OK",
+      "findings": []
+    }
+  },
+  "strict_coverage": {
+    "status": "COVERAGE_OK",
+    "passed": true,
+    "threshold_pct": 95.0,
+    "combined_coverage_pct": 99.7,
+    "total_statements": null,
+    "covered_statements": null,
+    "missing_lines_count": null,
+    "target_files": [
+      "verify_1389_sauers_r3.py"
+    ]
+  }
+}

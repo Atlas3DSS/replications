@@ -1,0 +1,23 @@
+{
+  "clutter": 0,
+  "files_scanned": 10,
+  "leaks": 0,
+  "passed": true,
+  "pragma_findings": 0,
+  "pragma_status": "ZERO_PRAGMA_OK",
+  "python_files_scanned": 5,
+  "scanned_files": [
+    "REPORT_1392.md",
+    "analyze_1392.py",
+    "deslop_lint_1392.log",
+    "plot_1392.py",
+    "prompts_sandbench_1392.json",
+    "run_1392_v100.py",
+    "run_manifest_1392.json",
+    "summary_1392.json",
+    "test_verify_1392.py",
+    "verify_1392.py"
+  ],
+  "schema": "centaur-audit-hygiene-v1",
+  "status": "HYGIENE_OK"
+}
