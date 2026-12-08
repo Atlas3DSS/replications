@@ -62,3 +62,7 @@ env -u PYTHONDONTWRITEBYTECODE /usr/bin/python3 -I tests/test_verify_repo.py -v
 ## License
 
 Repository tooling, documentation, and schemas are released under the [MIT License](LICENSE). Upstream studies retain their original licenses and attribution in [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
+---
+
+*Open frontier questions & prior-art calls: [nulspec.com/questions](https://nulspec.com/questions/) · Minimal Viable Corpus v1.1 (`btih:6bb952396faccd6d30d9b3e5b76d51b30582cc0b`) — pointers to earlier work or concrete counterexamples are welcome.*
